@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this template
+-->
+<html>
+
+<head>
+  <link rel="stylesheet" href="style.css">
+  <title> Inicio de Sesion </title>
+</head>
+
+<body>
+
+  <h1 >Inicio de Sesion</h1>
+  <h3 >¡Le damos la bienvenida!</h3>
+
+  <p >Inicie sesion con su cuenta</p>
+
+  <form action="inicio.html" class="info">
+    <fieldset id="fieldset-inicio">
+
+      <label for="nombre" >Indique su nombre</label><br>
+      <input type="text" id="nombre" name="nombre" placeholder="pon tu nombre aqui" required>
+      <br>
+      <label for="email" >Indique su email</label><br>
+      <input type="email" id="email" name="email" placeholder="pon tu email aqui" required>
+      <br>
+      <label for="contrasena" >Indique su contrasena</label><br>
+      <input type="password" id="contrasena" name="contrasena" placeholder="pon tu contrasena aqui" required>
+      <br>
+      <label for="Cedula" >Indique su Cedula</label><br>
+      <input type="number" id="Cedula" name="Cedula" placeholder="pon tu cedula aqui" required>
+      <br>
+
+      <p>Que tipo de inicio de sesion va querer</p>
+      <input type="radio" id="Profesor" value="Profesor" name="tipo_de_sesion" required>
+      <label for="Profesor"  > Profesor</label>
+      <br>
+      <input type="radio" id="Alumno" value="Alumno" name="tipo_de_sesion" required>
+      <label for="Alumno" > Alumno</label>
+      <br>
+      <input type="radio" id="Director" value="Director" name="tipo_de_sesion" required>
+      <label for="Director" > Director </label>
+
+      <br>
+
+      <label for="Grado" >Seleccione un grado:</label>
+      <select name="Grado" id="Grado" required>
+        <option value="Colegio">Colegio</option>
+        <option value="Escuela">Escuela</option>
+        <option value="Universidad">Universidad</option>
+      </select>
+
+      <br>
+      <label for="mensaje">
+        <p>Opcional</p>
+      </label>
+      <textarea id="mensaje" name="mensaje" rows="4" cols="50" placeholder="Danos tu opinion!!!"></textarea>
+
+      <br><br>
+
+      <button type="submit" method="post">Iniciar sesion</button>
+      <input type="reset" value="reset">
+      
+      <hr>
+      <input type="checkbox" id="terminos" name="terminos" required>
+      <label for="terminos" id="titulos">Aceptar los términos y condiciones</label>
+      <hr>
+    </fieldset>
+  </form>
+
+</body>
+
+</html>

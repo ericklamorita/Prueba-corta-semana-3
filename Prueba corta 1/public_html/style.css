@@ -1,0 +1,97 @@
+:root {
+  --primary-color: rgb(8, 1, 110);
+  --BG-primario: rgb(245, 240, 230);
+  --letrasP: rgb(55, 58, 60);
+  --color-cafe: rgb(139, 69, 19);
+  --texto-centrado: center;
+  --text-size: 1.5rem;
+  --text-arial: Arial, sans-serif;
+  --BG-secundario-button: rgb(10, 255, 2);
+  --borde--visible: none;
+}
+body {
+  background-color: var( --BG-primario);
+  margin: 0;
+  padding: 20px;
+  font-family: var(--text-arial);
+}
+#flexbox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  color: var(--primary-color);
+  text-align: var(--texto-centrado);
+  font-family: var(--text-arial);
+  font-size: var(--text-size);
+}
+
+p{
+  color: var(--letrasP);
+  text-align: justify;
+  line-height: 1.6;
+  font-size: clamp(15px,1vw,18px);
+  max-width: 70ch;
+}
+
+.info {
+  color: rgb(0, 51, 102);
+  background-color: rgb(230, 242, 255) ;
+  font-family: Verdana, sans-serif;
+  font-size: 15px;
+  flex-direction: column;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+button {
+  background-color: rgb(10, 255, 2);
+  background-color: var(--BG-secundario-button);
+  border: var(--borde--visible);
+  color: var(--BG-primario);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+button:hover {
+  --BG-secundario-button: rgb(25, 105, 0);
+}
+
+button:focus {
+  outline:  3px solid rgb(238, 255, 0);
+}
+
+
+#titulos {
+  color: 3px solid var(--primary-color);
+}
+
+.card {
+  display: grid;
+  grid-column-start: 2;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.1);
+  color: var(--BG-primario), rgb(0, 0, 0);
+  max-width: 300px;
+  padding: 16px; 
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+}
+@media(min-width: 769px) {
+  .content {
+    flex-direction: row;
+    gap: 20px;
+  }
+}
+
+
+
